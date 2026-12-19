@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0923-3sum-with-multiplicity](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Design
 |  |
 | ------- |
