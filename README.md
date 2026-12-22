@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0338-counting-bits](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
