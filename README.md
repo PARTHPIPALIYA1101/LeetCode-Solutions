@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Dijkstra's Algorithm
 |  |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
+| [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1202-smallest-string-with-swaps](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
