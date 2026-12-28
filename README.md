@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1202-smallest-string-with-swaps](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
 | [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [1310-xor-queries-of-a-subarray](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0257-binary-tree-paths](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [1202-smallest-string-with-swaps](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1844-replace-all-digits-with-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -261,4 +265,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+## Rolling Hash
+|  |
+| ------- |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+## Hash Function
+|  |
+| ------- |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 <!---LeetCode Topics End-->
