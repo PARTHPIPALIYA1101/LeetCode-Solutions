@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2256-minimum-average-difference](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
