@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
 | [3842-toggle-light-bulbs](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1844-replace-all-digits-with-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0923-3sum-with-multiplicity](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3692-majority-frequency-characters](https://github.com/PARTHPIPALIYA1101/LeetCode-Solutions/tree/master/3692-majority-frequency-characters) |
 ## Sorting
 |  |
